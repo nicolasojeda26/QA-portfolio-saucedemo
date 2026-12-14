@@ -1,0 +1,16 @@
+{
+  "name": "qa-portfolio-saucedemo",
+  "version": "1.0.0",
+  "description": "QA Portfolio - Test Plan, Test Cases, Bug Reports, SQL Validation & Cypress E2E Suite for Sauce Demo",
+  "author": "Nicolás Ojeda",
+  "license": "ISC",
+  "scripts": {
+    "test": "cypress run",
+    "cy:run": "cypress run",
+    "cy:open": "cypress open",
+    "cy:run:chrome": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
